@@ -1,0 +1,6 @@
+﻿SLA_Control_Status,Settlement_Aging_Bucket,Trade_Count
+WITHIN_SLA (T+0/T+1),0 Days (On Time),1066
+AT_RISK (T+1 to T+2),0 Days (On Time),349
+BREACHED (>T+2),3+ Days,41
+BREACHED (>T+2 Escalation),3+ Days (Unsettled/Open),35
+BREACHED (>T+2),2 Days,9
