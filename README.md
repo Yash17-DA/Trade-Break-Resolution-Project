@@ -23,7 +23,7 @@ In Capital Markets and Middle Office operations, uninvestigated trade breaks cre
   * Implements `ROW_NUMBER()` CTE deduplication (`WHERE rn = 1`) prior to outer joins to prevent many-to-many cartesian inflation.
   * Classifies breaks (`MATCHED`, `AMOUNT_BREAK`, `SETTLEMENT_DATE_BREAK`, `UNMATCHED_INTERNAL`, `MISSING_SWIFT_REF`, `MISSING_SETTLEMENT_DATE`), assigns severity tiers (`HIGH`, `MEDIUM`, `LOW`, `NONE`), computes signed vs. absolute dollar variance, and flags SLA control statuses (`WITHIN_SLA`, `AT_RISK (T+1 to T+2)`, `BREACHED (>T+2)`, `BREACHED (>T+2 Escalation)`).
 * **Executive & KRI Reporting (`Power BI Desktop` — DAX):**
-  * Two-page Star-Schema-aligned reporting layer with filter-context-safe DAX measures, dynamic RAG conditional formatting, and interactive cross-filtering.
+  * Two-page reporting layer with filter-context-safe DAX measures, dynamic RAG conditional formatting, and interactive cross-filtering.
 
 ---
 
